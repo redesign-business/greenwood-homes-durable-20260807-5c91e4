@@ -1,0 +1,75 @@
+{
+  "slugs": [
+    "navbar1_component",
+    "section_header111",
+    "section_stats45",
+    "section_portfolio11",
+    "section_layout620",
+    "section_testimonial2",
+    "footer3_component"
+  ],
+  "files": [
+    {
+      "path": "components/relume/Navbar1.tsx",
+      "sourceSha256": "71dc2863a4193a49a1c25a9824cfe38b84c256335772821de5e044fa8b6cdbf3",
+      "sha256": "7f8507da243a1e8a19811dcfea7f9a35270b8f86385eb546b75f8bc9f5e8dd87",
+      "compatibilityEdits": 4
+    },
+    {
+      "path": "components/relume/Header111.tsx",
+      "sourceSha256": "399c697c53dae7e5058c73fbd938cca90fb6de1fb4f18d746b760ebc662cbe79",
+      "sha256": "399c697c53dae7e5058c73fbd938cca90fb6de1fb4f18d746b760ebc662cbe79",
+      "compatibilityEdits": 0
+    },
+    {
+      "path": "components/relume/Stats45.tsx",
+      "sourceSha256": "bd94ee25bf37da34d96185cd78587b727152de6f035064c06909af1d871c934a",
+      "sha256": "bd94ee25bf37da34d96185cd78587b727152de6f035064c06909af1d871c934a",
+      "compatibilityEdits": 0
+    },
+    {
+      "path": "components/relume/Portfolio11.tsx",
+      "sourceSha256": "f18c581fd8b15ddd1fa3464e5c296fd6401d90f853ca5c6eea13ab026b39aba2",
+      "sha256": "f18c581fd8b15ddd1fa3464e5c296fd6401d90f853ca5c6eea13ab026b39aba2",
+      "compatibilityEdits": 0
+    },
+    {
+      "path": "components/relume/Layout620.tsx",
+      "sourceSha256": "710e83e0a0ed5439abc90cfee67b0f912ef87a57d65862bdbab0cf85b485652f",
+      "sha256": "710e83e0a0ed5439abc90cfee67b0f912ef87a57d65862bdbab0cf85b485652f",
+      "compatibilityEdits": 0
+    },
+    {
+      "path": "components/relume/Testimonial2.tsx",
+      "sourceSha256": "037475573d0f9c9a1b8ddc3a61f936f28ed34ad703fe034939abfe5ae64b2ee3",
+      "sha256": "037475573d0f9c9a1b8ddc3a61f936f28ed34ad703fe034939abfe5ae64b2ee3",
+      "compatibilityEdits": 0
+    },
+    {
+      "path": "components/relume/Footer3.tsx",
+      "sourceSha256": "416eae6f362a886dfd95b99ac260487ce153770366e401e8e670013622e8ad0d",
+      "sha256": "416eae6f362a886dfd95b99ac260487ce153770366e401e8e670013622e8ad0d",
+      "compatibilityEdits": 0
+    },
+    {
+      "path": "components/ui/badge.tsx",
+      "sourceSha256": "e24f4fee504f2518be17efc65370a2ee9fdd87a95ec6700882eaf7678d67ec7f",
+      "sha256": "e24f4fee504f2518be17efc65370a2ee9fdd87a95ec6700882eaf7678d67ec7f",
+      "compatibilityEdits": 0
+    },
+    {
+      "path": "components/ui/card.tsx",
+      "sourceSha256": "c8d59760c44fbfd7b092ce73059363b617db1efe2651e9916e0e151dcc4562df",
+      "sha256": "c8d59760c44fbfd7b092ce73059363b617db1efe2651e9916e0e151dcc4562df",
+      "compatibilityEdits": 0
+    }
+  ],
+  "dependencies": [
+    "@radix-ui/react-slot",
+    "class-variance-authority@0.7.1",
+    "clsx@^2.1.1",
+    "motion@^12.15.0",
+    "relume-icons@1.3.0",
+    "tailwind-merge@^2.2.2"
+  ]
+}
